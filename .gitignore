@@ -1,0 +1,16 @@
+# Backend
+backend/target/
+backend/*.log
+*.iml
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.vscode/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
