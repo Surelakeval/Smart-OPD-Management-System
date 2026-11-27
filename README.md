@@ -171,3 +171,4 @@ curl -X POST http://localhost:8080/api/notifications/send-reminders
 - *Appointments & Slot Picker*
 - *Doctor Panel & Consultation Form*
 - *Live Queue ("Now Serving")*
+# Smart-OPD-Management-System
